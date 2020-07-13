@@ -1,9 +1,4 @@
-![](https://www.notion.so/DB-10455a0176f94607803c84505d10c2df#07ede3f3fed04a2ba04de4de8aa19e0f)
-포트: 1234
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f214d605-262c-4490-8c1e-b0669c16a1e8/db.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f214d605-262c-4490-8c1e-b0669c16a1e8/db.png)
-
-### DB 선언문 - 1차
+![](https://ifh.cc/g/9Jga7y.png)### DB 선언문 - 1차
 
 ```sql
 create table userdata(
