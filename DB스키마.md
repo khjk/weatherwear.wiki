@@ -1,4 +1,5 @@
-![](https://ifh.cc/g/9Jga7y.png)### DB 선언문 - 1차
+![](https://ifh.cc/g/9Jga7y.png)
+### DB 선언문 - 1차
 
 ```sql
 create table userdata(
